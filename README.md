@@ -1,4 +1,4 @@
-# LoL Match Data Pipeline
+# MetaLoom
 
 A daily batch pipeline that ingests ranked League of Legends matches from the Riot API, stores raw JSON, models it into a normalized PostgreSQL schema, validates it with automated data quality checks, and serves a champion win rate dashboard.
 
