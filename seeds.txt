@@ -1,0 +1,3 @@
+# One Riot ID per line (Name#TAG). Start with your own account plus a few friends.
+# The pipeline pulls each player's recent ranked solo/duo games.
+YourName#NA1
